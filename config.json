@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "input_video_path": "input_video.mp4",
+  "output_video_path": "output_video.mp4",
+  "output_width": 1920,
+  "output_height": 1080,
+  "target_columns": 60,
+  "font_path": null,
+  "font_size": 20,
+  "levels": [
+    {
+      "color": "#000000",
+      "text": "面"
+    },
+    {
+      "color": "#1C1C1C",
+      "text": "气"
+    },
+    {
+      "color": "#393939",
+      "text": "河"
+    },
+    {
+      "color": "#555555",
+      "text": "北"
+    },
+    {
+      "color": "#717171",
+      "text": "富"
+    },
+    {
+      "color": "#8E8E8E",
+      "text": "兰"
+    },
+    {
+      "color": "#AAAAAA",
+      "text": "克"
+    },
+    {
+      "color": "#C6C6C6",
+      "text": "林"
+    },
+    {
+      "color": "#E3E3E3",
+      "text": "包"
+    },
+    {
+      "color": "#FFFFFF",
+      "text": "渣"
+    }
+  ]
+}

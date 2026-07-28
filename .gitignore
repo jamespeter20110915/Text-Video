@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+.*.tmp
+.video-render-*
+
+# Local media and legacy frame directories
+input_video.mp4
+output_video.mp4
+temp_frames/
+temp_processed/
